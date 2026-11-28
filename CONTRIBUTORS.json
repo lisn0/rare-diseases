@@ -1,3 +1,9 @@
 {
-  "contributors": []
+  "contributors": [
+    {
+      "github": "lisn0",
+      "handle": "lisn0",
+      "key_sha256": "dadfe02bd17ba193fbb5bccdae228c7654e4ddd2814090da212baec31fb724d4"
+    }
+  ]
 }
